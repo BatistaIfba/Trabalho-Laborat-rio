@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "nome": "Domm",
+        "ano_lancamento": 2016,
+        "estudio": "Id Software",
+        "nota": 10,
+        "analise": "I will never tire of this game, just goes so hard. Even after years of coming back to it I still find new ways to refine how I play. Hell the the enemies have pretty decent ai, imps require insane attention as well as soldiers when they charge shoot. Don't stop moving even for a moment and you'll find the pace. 10/10 in my book, Not to be nitpicky but the music in this game is far above eternals soundtrack. Perfect"
+    },
+    {
+        "id": 2,
+        "nome": "Control",
+        "ano_lancamento": 2020,
+        "estudio": "Remedy Entertainment",
+        "nota": 6,
+        "analise": "Nice game. But after 10 hours of gameplay, you persist more for the well-written story and sci-fi aesthetic than for the extremely repetitive combat, generic progression, and unrewarding exploration. After finishing it, I felt very little desire to try the DLCs. Some achievements were bugged and didn't unlock."
+    },
+    {
+        "id": 3,
+        "nome": "Red Dead Redemption",
+        "ano_lancamento": 2019,
+        "estudio": "Rockstar Games",
+        "nota": 1000,
+        "analise": "Simply a masterpiece, the story is so well written and the characters are incredibly complex. Wish everyone could play it at least once in their life :)"
+    }
+]

@@ -1,0 +1,9 @@
+Trabalho Laboratorio de Programação
+Aluno: João Batista V. C. Júnior 202511240010
+
+Objetivo: Criar uma aplicaçãp CRUD em terminal
+Tema escolhido: Aplicação de catalogação de Jogos
+
+O sistema cobre todo o gerenciamento essencial dos dados. Nele, você consegue cadastrar jogos preenchendo detalhes como nome, ano, estúdio, nota e até escrever sua própria análise. Além de criar novos registros, você tem total controle para listar a coleção completa, buscar um jogo específico pelo ID, editar qualquer informação que precisar e apagar jogos do banco de dados.
+
+Na parte técnica, usei listas para manter a coleção na memória e dicionários para organizar os detalhes de cada jogo. Já para não perder nada quando fecha o programa, usei JSON: ele salva e carrega tudo automaticamente no arquivo 'DB.json' sempre que você roda o sistema.

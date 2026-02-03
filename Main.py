@@ -39,11 +39,16 @@ def main():
             listar(db)
             input("Pressione ENTER para continuar.")
         elif opc == "2":
-            nome = input("Informe o nome do jogo: ")  
-            ano_lancamento = int(input("Informe o ano de lançamento: "))
-            estudio = input("Informe o nome do estudio: ")
-            nota = int(input("Infome a sua nota: "))
-            analise = input("Escreva uma breve resenha sobre oque você achou do jogo: ")
+            print("Infome o nome do jogo: ")
+            nome = verificar_texto() 
+            print("Informe o ano de lançamento: ")
+            ano_lancamento = verificar_int()
+            print("Informe o nome do estudio: ")
+            estudio = verificar_texto()
+            print("Infome a sua nota: ")
+            nota = verificar_int()
+            print("Escreva uma breve resenha sobre oque você achou do jogo: ")
+            analise = verificar_texto()
             criar(db, nome, ano_lancamento, estudio, nota, analise)
             salvar(db)
             input("Pressione ENTER para continuar.")
@@ -80,7 +85,7 @@ def main():
                 else:
                     print("Opçao inválida!")
             print("Informe o dado atualizado: ")
-            nova_informacao = verificar_int() if tipo_informacao == "ano_lancamento" or tipo_informacao == "nota" else input()
+            nova_informacao = verificar_int() if tipo_informacao == "ano_lancamento" or tipo_informacao == "nota" else verificar_texto()
             atualizar(db, id, tipo_informacao, nova_informacao)
             salvar(db)
             input("Pressione ENTER para continuar.")
@@ -157,6 +162,14 @@ def verificar_int():
             return num
         except Exception:
             print("ERRO! Digite um número!")
+
+def verificar_texto():
+    while True:
+        txt = input()
+        if txt.strip() == "":
+            print("Erro! Digite algo!")
+        else:
+            return txt
 
 
 if __name__ == "__main__":
